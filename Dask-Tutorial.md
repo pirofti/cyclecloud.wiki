@@ -16,3 +16,14 @@ Set `V` to the appropriate value and download the Dask installation file:
 
     $ V=1.2.2; wget -O blobs/dask-${V}.tar.gz https://github.com/dask/dask/archive/${V}.tar.gz
 
+Edit `projects.ini` to add the `dask` installer blob
+
+    [project]
+    version = 1.0.0
+    type = application
+    name = dask
+
+    [blobs]
+    files = dask-1.2.2.tar.gz
+
+The addition to the `project.ini` file defined the project type as application and the location of the required installation file within the blobs directory. Save the file and exit the editor.
