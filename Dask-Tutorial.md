@@ -60,3 +60,33 @@ Create a new script named `10.install_pypkgs.sh` inside the `default/cluster-ini
     # Install python packages
     pip install ${PY_PACKAGES}
     EOF
+
+## Make sure CycleCloud Configuration exists
+
+The following commands will ensure that `~/.cycle/config.ini` exists and it is properly configured:
+
+    $ cyclecloud initialize --force
+    CycleServer URL: [http://localhost:8080] https://localhost
+    Detected untrusted certificate.  Allow?: [yes]
+    CycleServer username: [paul]
+    CycleServer password:
+    
+    Generating CycleServer key...
+    Initial account already exists, skipping initial account creation.
+    CycleCloud configuration stored in /home/paul/.cycle/config.ini
+
+Use your `super-user` name instead of `paul` in the above.
+
+## Upload the Project
+
+First check your storage name:
+
+    $ cyclecloud locker list
+    azure-storage (az://cyclecloudjiitrabwsxjktm/cyclecloud)
+
+and then use it to upload your work
+
+    $ cyclecloud project upload azure-storage
+    Uploading to az://cyclecloudjiitrabwsxjktm/cyclecloud/projects/dask/1.0.0 (100%)
+    Uploading to az://cyclecloudjiitrabwsxjktm/cyclecloud/projects/dask/blobs (100%)
+    Upload complete!
