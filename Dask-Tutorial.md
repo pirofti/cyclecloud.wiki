@@ -44,3 +44,19 @@ The `cluster-init` directory contains three sub-directories: `files`, `scripts`,
 
 ## Create new script
 
+Create a new script named `10.install_pypkgs.sh` inside the `default/cluster-init/scripts` directory.
+
+    cat << EOF > ./default/cluster-init/scripts/10.install_pypkgs.sh
+    #!/bin/bash
+    set -ex
+    
+    # Set here the pip installable package names
+    PY_PACKAGES=dask
+    
+    # make a /mnt/resource/apps directory
+    # Azure VMs that have ephemeral storage have that mounted at /mnt/resource. If that does not exist this command will create it.
+    mkdir -p /mnt/resource/apps
+    
+    # Install python packages
+    pip install ${PY_PACKAGES}
+    EOF
