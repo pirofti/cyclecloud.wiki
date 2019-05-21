@@ -14,5 +14,5 @@ Move into the new project directory. It will contain three sub-directories, one 
 
 Set `V` to the appropriate value and download the Dask installation file:
 
-    $ V=1.2.2; wget -O blobs/dask-${V} https://github.com/dask/dask/archive/${V}.tar.gz
+    $ V=1.2.2; wget -O blobs/dask-${V}.tar.gz https://github.com/dask/dask/archive/${V}.tar.gz
 
