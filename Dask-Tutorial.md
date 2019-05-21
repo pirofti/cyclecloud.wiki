@@ -84,9 +84,15 @@ First check your storage name:
     $ cyclecloud locker list
     azure-storage (az://cyclecloudjiitrabwsxjktm/cyclecloud)
 
-and then use it to upload your work
+then use it to upload your work
 
     $ cyclecloud project upload azure-storage
     Uploading to az://cyclecloudjiitrabwsxjktm/cyclecloud/projects/dask/1.0.0 (100%)
     Uploading to az://cyclecloudjiitrabwsxjktm/cyclecloud/projects/dask/blobs (100%)
     Upload complete!
+
+Finally, make sure it is readable by others. You can change that in the GUI and test it with `pogo ls`:
+
+   $ pogo ls -lR az://cyclecloudjiitrabwsxjktm/cyclecloud
+
+you should see the contents of the `cyclecloud-dask` project in there.
