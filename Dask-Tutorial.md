@@ -96,3 +96,13 @@ Finally, make sure it is readable by others. You can change that in the GUI and 
    $ pogo ls -lR az://cyclecloudjiitrabwsxjktm/cyclecloud
 
 you should see the contents of the `cyclecloud-dask` project in there.
+
+## Importing and Deleting the Template
+
+In order to get the `dask` template in the `cyclecloud cluster` run the following command:
+
+    cyclecloud import_template dask -c "DASK" -f templates/dask.txt
+
+If later on you decide to remove it, just do:
+
+    cyclecloud delete_template DASK
