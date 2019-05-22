@@ -97,6 +97,10 @@ Finally, make sure it is readable by others. You can change that in the GUI and 
 
 you should see the contents of the `cyclecloud-dask` project in there.
 
+## The Template
+
+
+
 ## Importing and Deleting the Template
 
 In order to get the `dask` template in the `cyclecloud cluster` run the following command:
